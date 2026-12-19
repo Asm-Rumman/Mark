@@ -21,8 +21,7 @@
     var saved = null;
     try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) { saved = null; }
     if (saved && LANGS.indexOf(saved) > -1) return saved;
-    var nav = ((navigator.language || "en") + "").slice(0, 2).toLowerCase();
-    return LANGS.indexOf(nav) > -1 ? nav : "en";
+    return "en"; // English is always the default for first-time visitors
   }
 
   function renderCause() {
